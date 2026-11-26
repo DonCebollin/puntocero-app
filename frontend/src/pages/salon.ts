@@ -190,7 +190,7 @@ export async function renderPantallaSalon(contenedor: HTMLElement): Promise<void
           ${zona}
           <span class="text-texto/60 normal-case font-normal">(${mesasDeZona.filter((m) => m.estado !== "libre").length} Ocupadas / ${mesasDeZona.length} Totales)</span>
         </h2>
-        <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-x-2 gap-y-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 gap-x-6 gap-y-6">
           ${mesasDeZona
           .map(
             (mesa) => `
