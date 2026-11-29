@@ -143,3 +143,12 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 android/.idea/
+
+# Archivos locales de datos de prueba (no subir)
+seed-*.sql
+
+# Android / IDE / pruebas
+frontend/android/build
+.gradle
+.idea
+cypress/videos
