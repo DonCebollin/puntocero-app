@@ -8,7 +8,7 @@ export function renderPantallaRegistro(
   contenedor.innerHTML = `
     <div class="min-h-screen bg-superficie flex flex-col items-center justify-center p-4">
       <div class="bg-tarjeta rounded-lg p-6 w-full max-w-sm">
-        <img src="/logo.png" alt="Punto Cero" class="w-28 h-28 mx-auto mb-6" />
+        <img src="/logo.png" alt="Punto Cero" class="w-28 h-28 mx-auto mb-6 rounded-full" />
 
         <div id="error-registro" class="hidden bg-red-500/20 text-red-400 text-sm rounded p-2 mb-4"></div>
 

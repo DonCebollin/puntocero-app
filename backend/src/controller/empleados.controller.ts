@@ -2,7 +2,6 @@ import { Request, Response  } from "express";
 import jwt from "jsonwebtoken";
 import * as EmpleadoModel from "../models/Empleado";
 import { registroSchema, loginSchema } from "../validations/empleado.validation";
-import { no } from "zod/locales";
 
 const JWT_SECRET = process.env.JWT_SECRET || "clave_por_defecto_insegura";
 

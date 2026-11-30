@@ -1,6 +1,5 @@
 import { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
-import { error } from "node:console";
 
 const JWT_SECRET = process.env.JWT_SECRET || "clave_por_defecto_insegura";
 
